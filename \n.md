@@ -1,0 +1,1 @@
+In C, **`\n`** means "new line".
