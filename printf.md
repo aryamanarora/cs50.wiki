@@ -2,4 +2,5 @@
 
 ## Syntax
 `printf("string\n");`
+
 `printf("%i\n", integervar);`
